@@ -1,6 +1,0 @@
----
-updateGraph: semver-mode
-addReviewers: true
-reviewers:
-  - DanielHougaard
-  - maidul98

@@ -1,8 +1,0 @@
----
-addReviewers: true
-updateGraph: semver-mode
-reviewers:
-  - mangelajo
-  - bkhizgiy
-  - kirkbrauer
-  - bennyz
